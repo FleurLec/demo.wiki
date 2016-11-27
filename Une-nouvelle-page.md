@@ -1,6 +1,7 @@
 **Voici une image** :
 
- ![](http://hpics.li/e47cd7e)
+![YesWeCode](http://hpics.li/e47cd7e)
+
 
 ***
 
