@@ -28,15 +28,3 @@ Lancez la macro en executant le code :
 1. Freq qui fournit des elements de volumétries
 
 
-
-```javascript 
-var s = "JavaScript syntax highlighting"; alert(s); 
-``` 
-
-```R 
-DF <- read.csv(file, header = T)
-``` 
-
-```sas
-proc sort data=TITI nodupkeys; by TOTO;run; 
-``` 
