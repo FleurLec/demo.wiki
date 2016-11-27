@@ -1,7 +1,15 @@
 # Welcome to the demo wiki!
 
 ### Chapitre 1 : de quoi s'agit il ?
-`proc glm;`
+charger la librairie du projet : 
+
+`libname toto "/mutu/xxx/malibrairie;`
+
+puis lancez la macro en executant le code : 
+
+`%maMacroGeniale(param1, param2)`
+
+avec param1 votre 1er parametre et param2 votre 2nd
 
 > et ca quest ce que ca fait ?
 
