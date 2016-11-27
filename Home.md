@@ -1,0 +1,20 @@
+# Welcome to the demo wiki!
+
+### Chapitre 1 : de quoi s'agit il ?
+`proc glm;`
+
+> et ca quest ce que ca fait ?
+
+### Chapitre 2 : comment fait on  ?
+* bullet pont 1
+* bullet point 2
+
+### Chapitre 3 : C'est super, je veux faire pareil !!
+1. ca marche aussi avec des chiffres
+1. si si ca marche
+
+
+
+dsqdsq
+
+
